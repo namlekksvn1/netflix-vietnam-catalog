@@ -1,6 +1,32 @@
 {
   "metas": [
     {
+      "id": "tmdb:300523",
+      "type": "series",
+      "name": "The Blue Road",
+      "poster": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+      "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Mystery"
+      ]
+    },
+    {
+      "id": "tmdb:293607",
+      "type": "series",
+      "name": "100 Days of Deception",
+      "poster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action & Adventure",
+        "Drama"
+      ]
+    },
+    {
       "id": "tmdb:293610",
       "type": "series",
       "name": "Doctor X: Mafia in White",
@@ -28,19 +54,6 @@
       ]
     },
     {
-      "id": "tmdb:293607",
-      "type": "series",
-      "name": "100 Days of Deception",
-      "poster": "https://image.tmdb.org/t/p/w500/nzZRLsIPf4545w2vwvBz5xTdp3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action & Adventure",
-        "Drama"
-      ]
-    },
-    {
       "id": "tmdb:307853",
       "type": "series",
       "name": "Sunshine Through the Rain",
@@ -53,43 +66,17 @@
       ]
     },
     {
-      "id": "tmdb:300146",
+      "id": "tmdb:124364",
       "type": "series",
-      "name": "Where the Mask Ends",
-      "poster": "https://image.tmdb.org/t/p/w500/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
-      "description": "An ambitious street urchin seizes the chance to impersonate a noblewoman, and becomes the bride of a wounded war hero who seems sure to die.  But when her comatose husband awakens, she must navigate deadly schemes, win his heart through cunning, and uncover her royal heritage to triumph over rivals and rise from gutter to glory.",
-      "releaseInfo": "2026",
+      "name": "From",
+      "poster": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "releaseInfo": "2022",
       "genres": [
-        "Drama"
-      ]
-    },
-    {
-      "id": "tmdb:54650",
-      "type": "series",
-      "name": "Power",
-      "poster": "https://image.tmdb.org/t/p/w500/ctftzvyj8b0odco7EoS9VfJhf7K.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dffs8IiPXyo8lcd1Y1ObqiJG35T.jpg",
-      "description": "A successful New York entrepreneur lives a double life as the head of a drug empire that serves only the rich and influential, all while wanting to escape the underworld and keep his family safe.",
-      "releaseInfo": "2014",
-      "genres": [
-        "Crime",
-        "Drama"
-      ]
-    },
-    {
-      "id": "tmdb:225385",
-      "type": "series",
-      "name": "Black Doves",
-      "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "description": "When a spy posing as a politician's wife learns her lover has been murdered, an old assassin friend joins her on a quest for truth — and vengeance.",
-      "releaseInfo": "2024",
-      "genres": [
-        "Action & Adventure",
-        "Drama",
         "Mystery",
-        "Crime"
+        "Drama",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -102,6 +89,18 @@
       "releaseInfo": "2026",
       "genres": [
         "Mystery",
+        "Drama"
+      ]
+    },
+    {
+      "id": "tmdb:300146",
+      "type": "series",
+      "name": "Where the Mask Ends",
+      "poster": "https://image.tmdb.org/t/p/w500/lneFeeibBiJu7NpPlD3XUUb1pgI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oagkprEWVF8EDyGMoQlTQajbsWH.jpg",
+      "description": "An ambitious street urchin seizes the chance to impersonate a noblewoman, and becomes the bride of a wounded war hero who seems sure to die.  But when her comatose husband awakens, she must navigate deadly schemes, win his heart through cunning, and uncover her royal heritage to triumph over rivals and rise from gutter to glory.",
+      "releaseInfo": "2026",
+      "genres": [
         "Drama"
       ]
     },
