@@ -35,7 +35,7 @@
       "type": "movie",
       "name": "Guarding Stars",
       "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
       "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
       "releaseInfo": "2026",
       "genres": [
@@ -57,18 +57,17 @@
       ]
     },
     {
-      "id": "tmdb:48610",
+      "id": "tmdb:1528577",
       "type": "movie",
       "name": "Bunny!",
-      "poster": "https://image.tmdb.org/t/p/w500/9CApdJg7tPwLMp2EJy7JudHWMYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pBUgZj5dkuzatd29lcJbKDHP0L1.jpg",
-      "description": "Bunny, an elderly rabbit who uses a walker, is in her kitchen one night baking a cake. A pesky and persistent moth bangs about the kitchen. Nothing is what it seems.",
-      "releaseInfo": "1998",
+      "poster": "https://image.tmdb.org/t/p/w500/xoz3AcRfLpT3m780dAJweHX1JcH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wDUrTRRXh7DzhZtTI1YkAkTc89S.jpg",
+      "description": "A host of a relationship advice television programme starts to see cracks in her own marriage after the appearance of a mysterious guest.",
+      "releaseInfo": "2026",
       "genres": [
-        "Animation",
+        "Romance",
         "Drama",
-        "Fantasy",
-        "Comedy"
+        "Thriller"
       ]
     },
     {
