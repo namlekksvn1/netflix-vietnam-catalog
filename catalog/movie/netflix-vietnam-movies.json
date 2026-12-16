@@ -1,6 +1,19 @@
 {
   "metas": [
     {
+      "id": "tmdb:1567937",
+      "type": "movie",
+      "name": "V",
+      "poster": "https://image.tmdb.org/t/p/w500/gT72HFCF4PBjMbNeqWpWToMkcAn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+      "description": "In the early 1990s, this city of desire, once a land of opportunity, was plagued by rampant crime and a breakdown of order. Man Tsz-keung, a working-class man desperate to change his fate, meets flight attendant Lok Ka-yuen, and the two team up to rob a large sum of money. This success fuels Man Tsz-keung's madness, pushing him into a deeper power struggle with wealthy businessman Chan Fai-yin. Meanwhile, mainland police officer Qi Honggang and Hong Kong police officer Guan Suchen continue their investigation of Wan Ziqiang, leading to a joint operation between the two police forces, setting the stage for a clash between good and evil. This film is fictional.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Crime"
+      ]
+    },
+    {
       "id": "tmdb:969681",
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
@@ -12,6 +25,19 @@
         "Science Fiction",
         "Action",
         "Adventure"
+      ]
+    },
+    {
+      "id": "tmdb:615457",
+      "type": "movie",
+      "name": "Nobody",
+      "poster": "https://image.tmdb.org/t/p/w500/oBgWY00bEFeZ9N25wWVyuQddbAo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/61MrK5U4w4MVL1vfwoG12zYPJ8B.jpg",
+      "description": "Hutch Mansell, a suburban dad, overlooked husband, nothing neighbor — a \"nobody.\" When two thieves break into his home one night, Hutch's unknown long-simmering rage is ignited and propels him on a brutal path that will uncover dark secrets he fought to leave behind.",
+      "releaseInfo": "2021",
+      "genres": [
+        "Action",
+        "Thriller"
       ]
     },
     {
@@ -31,32 +57,6 @@
       ]
     },
     {
-      "id": "tmdb:1551025",
-      "type": "movie",
-      "name": "Guarding Stars",
-      "poster": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7s1ysyCATVEiDGLCRLWuC74U7K9.jpg",
-      "description": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tmdb:1458300",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "releaseInfo": "2026",
-      "genres": [
-        "War",
-        "Drama"
-      ]
-    },
-    {
       "id": "tmdb:1528577",
       "type": "movie",
       "name": "Bunny!",
@@ -71,28 +71,43 @@
       ]
     },
     {
-      "id": "tmdb:1480665",
+      "id": "tmdb:1515392",
       "type": "movie",
-      "name": "The Hunchback, Soul of Paris",
-      "poster": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "name": "Bad Day",
+      "poster": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
       "releaseInfo": "2026",
       "genres": [
-        "Drama"
+        "Comedy"
       ]
     },
     {
-      "id": "tmdb:1249213",
+      "id": "tmdb:333339",
       "type": "movie",
-      "name": "Drop",
-      "poster": "https://image.tmdb.org/t/p/w500/hSQPSW8aLjsMBfwqGjgJ6HozTkp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/akBGSguhkAj1TXOdZUcL11e1hpH.jpg",
-      "description": "Violet, a widowed mother on her first date in years, arrives at an upscale restaurant where she is relieved that her date, Henry, is more charming and handsome than she expected. But their chemistry begins to curdle as Violet begins being irritated and then terrorized by a series of anonymous drops to her phone.",
-      "releaseInfo": "2025",
+      "name": "Ready Player One",
+      "poster": "https://image.tmdb.org/t/p/w500/pU1ULUq8D3iRxl1fdX2lZIzdHuI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5a7lMDn3nAj2ByO0X1fg6BhUphR.jpg",
+      "description": "When the creator of a popular video game system dies, a virtual contest is created to compete for his fortune.",
+      "releaseInfo": "2018",
       "genres": [
-        "Mystery",
-        "Thriller"
+        "Adventure",
+        "Action",
+        "Science Fiction"
+      ]
+    },
+    {
+      "id": "tmdb:1372",
+      "type": "movie",
+      "name": "Blood Diamond",
+      "poster": "https://image.tmdb.org/t/p/w500/tnLxPpajkbVdbQl5B9CuD7sSpz9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qrAwMckxNbnEdINi0aYU0608XMy.jpg",
+      "description": "An ex-mercenary turned smuggler. A Mende fisherman. Amid the explosive civil war overtaking 1999 Sierra Leone, these men join for two desperate missions: recovering a rare pink diamond of immense value and rescuing the fisherman's son, conscripted as a child soldier into the brutal rebel forces ripping a swath of torture and bloodshed countrywide.",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Action"
       ]
     },
     {
@@ -109,30 +124,17 @@
       ]
     },
     {
-      "id": "tmdb:1569555",
+      "id": "tmdb:241554",
       "type": "movie",
-      "name": "Fish, Fists and Ambergris",
-      "poster": "https://image.tmdb.org/t/p/w500/7fHlcEovyJY1YhTd8FaJXj1mUk8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ociHIRRo2HNgRG2et4nDyNyTrM5.jpg",
-      "description": "The treasured relic of Long Diên Hương fishing village is stolen, setting off a thrilling pursuit. Beyond its spectacular martial arts sequences, the film delivers laughter, unity, and the heartfelt human values of the coastal villagers.",
-      "releaseInfo": "2025",
+      "name": "Run All Night",
+      "poster": "https://image.tmdb.org/t/p/w500/owTdkLW0uoVTUPtM5h4gw88prdC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg",
+      "description": "Brooklyn mobster and prolific hit man Jimmy Conlon has seen better days. Longtime best friend of a mob boss, Jimmy is haunted by the sins of his past—as well as a dogged police detective who’s been one step behind Jimmy for 30 years. But when Jimmy’s estranged son becomes a target, Jimmy must make a choice between the crime family he chose and the real family he abandoned long ago. Now, with nowhere safe to turn, Jimmy has just one night to figure out exactly where his loyalties lie and to see if he can finally make things right.",
+      "releaseInfo": "2015",
       "genres": [
         "Action",
-        "Adventure",
-        "Comedy"
-      ]
-    },
-    {
-      "id": "tmdb:1391703",
-      "type": "movie",
-      "name": "The 4 Rascals",
-      "poster": "https://image.tmdb.org/t/p/w500/xfCtJdLp6lZiBZhrr9OCGhFWXyu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1c675BVbmNm1OoshmUWlL3wsgNt.jpg",
-      "description": "When her boyfriend grows close to a wealthy new colleague, a woman and her friends set out to expose the woman's true motives.",
-      "releaseInfo": "2025",
-      "genres": [
-        "Comedy",
-        "Romance"
+        "Crime",
+        "Thriller"
       ]
     }
   ]
